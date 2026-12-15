@@ -1,0 +1,2 @@
+# Python 3.9 or later. All modules use the standard library.
+# No external dependencies or downloads are needed.
